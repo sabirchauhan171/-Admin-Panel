@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#eef0f7" />
+  <title>Nimbus Ops | Create Account</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+    crossorigin="anonymous" />
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+
+<body>
+  <div class="auth-shell">
+    <div class="auth-card">
+      <div class="auth-brand">
+        <div style="width:36px;height:36px;border-radius:10px;background:linear-gradient(135deg,#6a5cf0,#12a67e);display:flex;align-items:center;justify-content:center;font-family:'Space Grotesk',sans-serif;font-weight:700;color:#fff;">N</div>
+        <div style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:18px;color:var(--text-strong);">Nimbus Ops</div>
+      </div>
+
+      <h1 class="auth-title">Create your account</h1>
+      <p class="auth-sub">JOIN THE OPS CONSOLE</p>
+
+      <% if (typeof error !== 'undefined' && error) { %>
+        <div class="auth-error"><i class="bi bi-exclamation-triangle"></i> <%= error %></div>
+      <% } %>
+
+      <form action="/signup" method="post">
+        <div class="field">
+          <label for="suName">Full name</label>
+          <div class="input-icon-group">
+            <input id="suName" name="name" type="text" class="input" placeholder="Jordan Lee" required />
+            <i class="bi bi-person"></i>
+          </div>
+        </div>
+        <div class="field">
+          <label for="suEmail">Email</label>
+          <div class="input-icon-group">
+            <input id="suEmail" name="email" type="email" class="input" placeholder="you@company.com" required />
+            <i class="bi bi-envelope"></i>
+          </div>
+        </div>
+        <div class="field">
+          <label for="suPassword">Password</label>
+          <div class="input-icon-group">
+            <input id="suPassword" name="password" type="password" class="input" placeholder="At least 6 characters" required minlength="6" />
+            <i class="bi bi-lock-fill"></i>
+          </div>
+        </div>
+
+        <div class="check-row">
+          <input type="checkbox" id="terms" required />
+          <label for="terms">I agree to the <a href="#" style="color:var(--accent-strong)">terms</a></label>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-block">Create Account <i class="bi bi-arrow-right"></i></button>
+      </form>
+
+      <div class="auth-divider">or continue with</div>
+      <div class="social-row">
+        <a href="#" class="btn btn-ghost btn-block"><i class="bi bi-facebook"></i> Continue with Facebook</a>
+        <a href="#" class="btn btn-ghost btn-block"><i class="bi bi-google"></i> Continue with Google</a>
+      </div>
+
+      <p class="auth-foot">Already have an account? <a href="/login">Sign in</a></p>
+    </div>
+  </div>
+</body>
+
+</html>

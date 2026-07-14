@@ -1,0 +1,48 @@
+<aside class="sidebar" id="sidebar">
+  <div class="sidebar-brand">
+    <div class="mark">N</div>
+    <div class="name">Nimbus Ops
+      <small>CONTROL PANEL</small>
+    </div>
+  </div>
+
+  <nav class="sidebar-nav">
+    <div class="nav-section-label">Overview</div>
+    <div class="nav-item">
+      <a href="/" class="nav-link <%= activePage == 'dashboard' ? 'active' : '' %>">
+        <i class="bi bi-grid-1x2-fill"></i>
+        <span>Dashboard</span>
+      </a>
+    </div>
+
+    <div class="nav-section-label" style="margin-top:14px">Workspace</div>
+    <div class="nav-item">
+      <a href="/forms" class="nav-link <%= activePage === 'forms' ? 'active' : '' %>">
+        <i class="bi bi-ui-checks"></i>
+        <span>Forms</span>
+      </a>
+    </div>
+    <div class="nav-item">
+      <a href="/tables" class="nav-link <%= activePage === 'tables' ? 'active' : '' %>">
+        <i class="bi bi-table"></i>
+        <span>Tables</span>
+      </a>
+    </div>
+
+    <div class="nav-section-label" style="margin-top:14px">Session</div>
+    <div class="nav-item">
+      <a href="/logout" class="nav-link">
+        <i class="bi bi-box-arrow-right"></i>
+        <span>Sign out</span>
+      </a>
+    </div>
+  </nav>
+
+  <div class="sidebar-foot">
+    <div class="status-pill">
+      <span class="dot"></span>
+      All systems operational
+    </div>
+  </div>
+</aside>
+<div class="overlay" id="overlay"></div>

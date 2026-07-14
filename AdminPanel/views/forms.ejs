@@ -1,0 +1,196 @@
+<%- include('partials/head') %>
+<%- include('partials/sidebar') %>
+<main class="main">
+  <%- include('partials/navbar') %>
+  <div class="content">
+
+    <div class="page-head">
+      <div>
+        <h1>Forms</h1>
+        <div class="eyebrow" style="margin-top:6px">Input elements &middot; components reference</div>
+      </div>
+      <div class="breadcrumb">
+        <a href="/">Home</a>
+        <span class="sep">/</span>
+        <span class="cur">Forms</span>
+      </div>
+    </div>
+
+    <div class="grid grid-2">
+
+      <div class="card">
+        <div class="card-head"><h3>Quick Example</h3></div>
+        <div class="card-body">
+          <div class="field">
+            <label for="exampleInputEmail1">Email address</label>
+            <input type="email" class="input" id="exampleInputEmail1" placeholder="name@example.com" />
+            <div class="form-hint">We'll never share your email with anyone else.</div>
+          </div>
+          <div class="field">
+            <label for="exampleInputPassword1">Password</label>
+            <input type="password" class="input" id="exampleInputPassword1" placeholder="********" />
+          </div>
+          <div class="field">
+            <label for="inputGroupFile02">Upload file</label>
+            <input type="file" class="input" id="inputGroupFile02" />
+          </div>
+          <div class="check-row">
+            <input type="checkbox" id="exampleCheck1" />
+            <label for="exampleCheck1">Check me out</label>
+          </div>
+          <button type="submit" class="btn btn-primary">Submit</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-head"><h3>Input Group</h3></div>
+        <div class="card-body">
+          <div class="field">
+            <label>Username</label>
+            <input type="text" class="input" placeholder="Username" />
+          </div>
+          <div class="field">
+            <label>Recipient</label>
+            <input type="text" class="input" placeholder="Recipient's username" />
+          </div>
+          <div class="field">
+            <label for="basic-url">Your vanity URL</label>
+            <input type="text" class="input" id="basic-url" placeholder="nimbus.ops/username" />
+          </div>
+          <div class="field">
+            <label>Amount</label>
+            <input type="text" class="input" placeholder="$0.00" />
+          </div>
+          <div class="field">
+            <label>Server</label>
+            <input type="text" class="input" placeholder="Server address" />
+          </div>
+          <div class="field">
+            <label>Comments</label>
+            <textarea class="input" placeholder="Leave a comment here"></textarea>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-head"><h3>Checks &amp; Radios</h3></div>
+        <div class="card-body">
+          <div class="check-row">
+            <input class="check-input" type="checkbox" id="check-default" />
+            <label for="check-default">Default</label>
+          </div>
+          <div class="check-row">
+            <input type="checkbox" id="check-checked" checked />
+            <label for="check-checked">Pre-checked</label>
+          </div>
+          <div class="check-row">
+            <input type="checkbox" id="check-disabled" disabled />
+            <label for="check-disabled">Disabled</label>
+          </div>
+          <div class="check-row">
+            <input type="radio" name="radioGroup" id="radio-1" checked />
+            <label for="radio-1">Option one</label>
+          </div>
+          <div class="check-row">
+            <input type="radio" name="radioGroup" id="radio-2" />
+            <label for="radio-2">Option two</label>
+          </div>
+          <div class="check-row">
+            <label class="switch">
+              <input type="checkbox" id="switch-1" />
+              <span class="track"></span>
+            </label>
+            <label for="switch-1">Notifications</label>
+          </div>
+          <div class="check-row">
+            <label class="switch">
+              <input type="checkbox" id="switch-2" checked />
+              <span class="track"></span>
+            </label>
+            <label for="switch-2">Auto-save</label>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-head"><h3>Selects, Ranges &amp; File</h3></div>
+        <div class="card-body">
+          <div class="field">
+            <label for="select-default">Select</label>
+            <select class="input" id="select-default">
+              <option selected>Open this select menu</option>
+              <option>One</option>
+              <option>Two</option>
+              <option>Three</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="select-multiple">Multi-select</label>
+            <select class="input" id="select-multiple" multiple size="3">
+              <option>Apple</option>
+              <option selected>Orange</option>
+              <option>Pear</option>
+              <option>Mango</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="range-1">Range <span id="range-1-out" class="mono" style="color:var(--accent-strong)"></span></label>
+            <input type="range" class="range" id="range-1" min="0" max="100" value="35" data-out="#range-1-out" />
+          </div>
+          <div class="field">
+            <label for="form-file-multi">Multiple files</label>
+            <input class="input" type="file" id="form-file-multi" multiple />
+          </div>
+          <div class="field">
+            <label for="form-color">Color</label>
+            <input type="color" class="input" id="form-color" value="#6a5cf0" style="height:42px; padding:4px;" />
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-head"><h3>Floating Labels</h3></div>
+        <div class="card-body">
+          <div class="field">
+            <label for="floatingEmail">Email address</label>
+            <input type="email" class="input" id="floatingEmail" placeholder="name@example.com" />
+          </div>
+          <div class="field">
+            <label for="floatingPwd">Password</label>
+            <input type="password" class="input" id="floatingPwd" placeholder="Password" />
+          </div>
+          <div class="field">
+            <label for="floatingTextarea">Comments</label>
+            <textarea class="input" id="floatingTextarea" placeholder="Leave a comment here"></textarea>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-head"><h3>Disabled &amp; Readonly</h3></div>
+        <div class="card-body">
+          <div class="field">
+            <label for="dis-text">Disabled text</label>
+            <input type="text" class="input" id="dis-text" value="Can't touch this" disabled />
+          </div>
+          <div class="field">
+            <label for="ro-text">Readonly text</label>
+            <input type="text" class="input" id="ro-text" value="Read me, but don't write me" readonly />
+          </div>
+          <div class="field">
+            <label for="dis-select">Disabled select</label>
+            <select id="dis-select" class="input" disabled>
+              <option>Locked option</option>
+            </select>
+          </div>
+          <div class="check-row">
+            <input type="checkbox" id="dis-check" disabled />
+            <label for="dis-check">Can't check this</label>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+  <%- include('partials/footer') %>
